@@ -1,0 +1,26 @@
+{
+ "renders": {
+  "hero": [
+   1865,
+   1200
+  ],
+  "sketch": [
+   1980,
+   1709
+  ]
+ },
+ "lobby": [
+  {
+   "file": "lobby/01.webp",
+   "kind": "lobby",
+   "w": 1600,
+   "h": 899
+  },
+  {
+   "file": "lobby/02.webp",
+   "kind": "lobby",
+   "w": 1600,
+   "h": 2059
+  }
+ ]
+}
